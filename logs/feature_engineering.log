@@ -1,0 +1,12 @@
+2025-07-24 04:10:27,719 - feature_engineering - DEBUG - Parameters from params.yaml loaded
+2025-07-24 04:10:27,730 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2025-07-24 04:10:27,734 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2025-07-24 04:10:27,775 - feature_engineering - DEBUG - TFIDF Vectors created for Train and Test Data
+2025-07-24 04:10:27,955 - feature_engineering - DEBUG - Data Saved:./data/processed/train_tfidf.csv
+2025-07-24 04:10:28,116 - feature_engineering - DEBUG - Data Saved:./data/processed/test_tfidf.csv
+2025-07-24 04:32:32,049 - feature_engineering - DEBUG - Parameters from params.yaml loaded
+2025-07-24 04:32:32,064 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2025-07-24 04:32:32,070 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2025-07-24 04:32:32,117 - feature_engineering - DEBUG - TFIDF Vectors created for Train and Test Data
+2025-07-24 04:32:32,260 - feature_engineering - DEBUG - Data Saved:./data/processed/train_tfidf.csv
+2025-07-24 04:32:32,284 - feature_engineering - DEBUG - Data Saved:./data/processed/test_tfidf.csv

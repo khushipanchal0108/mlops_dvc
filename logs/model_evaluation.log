@@ -1,0 +1,10 @@
+2025-07-24 04:30:05,404 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2025-07-24 04:30:05,567 - model_evaluation - DEBUG - Model loaded from ./model/model.pkl
+2025-07-24 04:30:05,575 - model_evaluation - DEBUG - Test Data Loaded from ./data/processed/test_tfidf.csv
+2025-07-24 04:30:05,592 - model_evaluation - DEBUG - Model Evaluation are accuracy: 0.963899 , precision : 0.875000, recall : 0.750000, auc: 0.868976
+2025-07-24 04:30:05,883 - model_evaluation - ERROR - Unexpected error : Empty git repo
+2025-07-24 04:32:37,307 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2025-07-24 04:32:37,415 - model_evaluation - DEBUG - Model loaded from ./model/model.pkl
+2025-07-24 04:32:37,424 - model_evaluation - DEBUG - Test Data Loaded from ./data/processed/test_tfidf.csv
+2025-07-24 04:32:37,441 - model_evaluation - DEBUG - Model Evaluation are accuracy: 0.963899 , precision : 0.875000, recall : 0.750000, auc: 0.868976
+2025-07-24 04:32:37,996 - model_evaluation - ERROR - Unexpected error : Empty git repo
