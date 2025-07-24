@@ -81,3 +81,22 @@ stages:
       md5: 2f7954d117f65c0af0e3e6b8d64c5569
       size: 3092214
       isexec: true
+  model_evaluation:
+    cmd: python src/model_evaluation.py
+    deps:
+    - path: model/model.pkl
+      hash: md5
+      md5: 2f7954d117f65c0af0e3e6b8d64c5569
+      size: 3092214
+      isexec: true
+    - path: src/model_evaluation.py
+      hash: md5
+      md5: 4a389fbdb8262a152c515878c897e30f
+      size: 4560
+      isexec: true
+    outs:
+    - path: reports/metrics.json
+      hash: md5
+      md5: ebcd91f70897c40dc1ca37842838730c
+      size: 113
+      isexec: true
