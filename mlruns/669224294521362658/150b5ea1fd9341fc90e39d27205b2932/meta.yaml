@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/Khushi Panchal/Desktop/mlops_dvc_aws/mlruns/669224294521362658/150b5ea1fd9341fc90e39d27205b2932/artifacts
+end_time: 1754539353548
+entry_point_name: ''
+experiment_id: '669224294521362658'
+lifecycle_stage: active
+run_id: 150b5ea1fd9341fc90e39d27205b2932
+run_name: train
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754539345570
+status: 3
+tags: []
+user_id: khushi_panchal

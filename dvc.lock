@@ -68,8 +68,8 @@ stages:
       nfiles: 2
     - path: src/model_building.py
       hash: md5
-      md5: 39f5af9ca58717c6068d56b03fb54056
-      size: 4211
+      md5: a63cbf43915d0f23d2ebe3451c61a0fe
+      size: 4217
       isexec: true
     params:
       params.yaml:
@@ -91,8 +91,8 @@ stages:
       isexec: true
     - path: src/model_evaluation.py
       hash: md5
-      md5: ab1a2fca160efd33aed35c4c2fd99ac8
-      size: 4925
+      md5: 93f7cb0b94560887c5045bd74f65f5ef
+      size: 4928
       isexec: true
     outs:
     - path: reports/metrics.json

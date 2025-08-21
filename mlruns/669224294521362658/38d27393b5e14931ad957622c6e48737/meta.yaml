@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/Khushi Panchal/Desktop/mlops_dvc_aws/mlruns/669224294521362658/38d27393b5e14931ad957622c6e48737/artifacts
+end_time: 1754539668712
+entry_point_name: ''
+experiment_id: '669224294521362658'
+lifecycle_stage: active
+run_id: 38d27393b5e14931ad957622c6e48737
+run_name: eval
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754539665872
+status: 4
+tags: []
+user_id: khushi_panchal

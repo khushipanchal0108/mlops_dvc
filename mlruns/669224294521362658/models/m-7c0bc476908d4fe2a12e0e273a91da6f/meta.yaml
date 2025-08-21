@@ -1,0 +1,10 @@
+artifact_location: file:///mnt/c/Users/Khushi Panchal/Desktop/mlops_dvc_aws/mlruns/669224294521362658/models/m-7c0bc476908d4fe2a12e0e273a91da6f/artifacts
+creation_timestamp: 1754539347457
+experiment_id: '669224294521362658'
+last_updated_timestamp: 1754539353158
+model_id: m-7c0bc476908d4fe2a12e0e273a91da6f
+model_type: null
+name: 150b5ea1fd9341fc90e39d27205b2932
+source_run_id: 150b5ea1fd9341fc90e39d27205b2932
+status: 2
+status_message: null

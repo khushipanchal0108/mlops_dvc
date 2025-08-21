@@ -1,0 +1,6 @@
+artifact_location: file:///mnt/c/Users/Khushi Panchal/Desktop/mlops_dvc_aws/mlruns/802065111048158120
+creation_time: 1754540120089
+experiment_id: '802065111048158120'
+last_update_time: 1754540120089
+lifecycle_stage: active
+name: Spam-Classifier-Pipeline2
